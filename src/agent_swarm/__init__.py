@@ -1,2 +1,12 @@
+"""Dynamic parallel agent swarm and its command-line entry point."""
+
+from .agent import app, root_agent
+
+
 def main() -> None:
-    print("Hello from agent-swarm!")
+    from .cli import main as run
+
+    run()
+
+
+__all__ = ["app", "root_agent", "main"]
